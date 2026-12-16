@@ -40,3 +40,4 @@ https://kega-coder.github.io/kegaogetswe-portfolio/
 
 - Email: kegaogetswemalapela@gmail.com
 - GitHub: [kega-coder](https://github.com/kega-coder)
+- Linkedin: https://www.linkedin.com/in/kegaogetswe-malapela-647773347/
