@@ -9,6 +9,9 @@ My personal portfolio website. I'm a Mathematical Sciences undergraduate at Sefa
 - Certifications from Cisco Networking Academy and SheCodes
 - Leadership and student involvement
 - Contact details
+## Live Demo
+https://kega-coder.github.io/kegaogetswe-portfolio/
+
 
 ## Features
 
